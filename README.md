@@ -1,6 +1,6 @@
-# Indostage static website copy
+# IndoStage fresh website
 
-Static copy of `indostage.in` prepared for Vercel. The compiled app is served from `index.html`, with `/about`, `/services`, `/shivachatrapati`, and `/contact` routed back to the SPA through `vercel.json`.
+A custom static website for IndoStage Creative & Production, prepared for Vercel.
 
 ## Local preview
 
@@ -8,4 +8,6 @@ Static copy of `indostage.in` prepared for Vercel. The compiled app is served fr
 npm start
 ```
 
-Open <http://localhost:3000>.
+## Deploy
+
+Vercel uses `npm run build` and serves the generated `dist` folder. Route rewrites in `vercel.json` support `/about`, `/services`, `/shivachatrapati`, and `/contact`.

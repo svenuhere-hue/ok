@@ -1,9 +1,9 @@
 {
-  "name": "indostage-static-copy",
+  "name": "indostage-fresh-design",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 3000",
-    "build": "rm -rf dist && mkdir -p dist && cp -R index.html assets favicon.png dist/"
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css app.js favicon.png dist/"
   }
 }
